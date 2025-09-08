@@ -1,0 +1,35 @@
+<div class="auth-container">
+  <div class="auth-card">
+    <h2>Welcome Back</h2>
+    <p class="subtitle">Login to continue your journey</p>
+
+    <form (ngSubmit)="onLogin()" #loginForm="ngForm">
+      <div class="form-group">
+        <input 
+          type="email"
+          name="email"
+          placeholder="Email"
+          required
+          [(ngModel)]="email"
+        />
+      </div>
+
+      <div class="form-group">
+        <input 
+          type="password"
+          name="password"
+          placeholder="Password"
+          required
+          [(ngModel)]="password"
+        />
+      </div>
+
+      <button type="submit" class="btn">Login</button>
+    </form>
+
+    <p class="switch">
+      Don’t have an account? 
+      <a routerLink="/auth/register">Register here</a>
+    </p>
+  </div>
+</div>
